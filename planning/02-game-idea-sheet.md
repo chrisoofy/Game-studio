@@ -4,10 +4,16 @@
 > **TWO WORLDS. ONE SPIRIT.**  
 > A supernatural anime battle royale where human players fight for survival while aliens and yokai roam the same arena.
 
-| ![Momo Ayase](https://anime-dandadan.com/_assets/images/char/detail/momo_pc.png) | ![Okarun](https://anime-dandadan.com/_assets/images/char/detail/ken_pc.png) | ![Aira Shiratori](https://anime-dandadan.com/_assets/images/char/detail/aira_pc.png?202408=) | ![Jiji](https://anime-dandadan.com/_assets/images/char/detail/jiji_pc.png?202408=) |
-|:--:|:--:|:--:|:--:|
-| **MOMO** | **OKARUN** | **AIRA** | **JIJI** |
-| Psychic abilities | Supernatural speed and power | Hair-based supernatural attacks | Powerful spirit energy |
+## PLAYABLE CHARACTER ROSTER
+
+The game is planned to feature a **large, expandable roster of Dandadan characters from both the anime and manga**. Momo Ayase, Okarun, Aira Shiratori, and Jiji are four examples to illustrate the game's character-based combat; they are **not** the complete roster or a four-character limit.
+
+| Example character | Combat identity |
+|---|---|
+| **Momo Ayase** | Psychic abilities |
+| **Okarun** | Supernatural speed and power |
+| **Aira Shiratori** | Hair-based supernatural attacks |
+| **Jiji** | Powerful spirit energy |
 
 ---
 
@@ -24,47 +30,41 @@
 
 ## WHAT MAKES IT DIFFERENT?
 
-**Two supernatural worlds share one battlefield.** Players are not the only danger: NPC aliens and yokai actively inhabit the arena, creating unpredictable encounters while the player-versus-player battle unfolds.
+**Two supernatural worlds share one battlefield.** Players are not the only danger: multiple types of NPC aliens and yokai inhabit the arena. Each faction has distinct enemy types, behavior, combat styles, and effects, creating unpredictable encounters while the player-versus-player battle unfolds.
 
-<details>
-<summary><strong>GAMEPLAY MOMENT 1 — EXPLORE</strong></summary>
+## THREE GAMEPLAY MOMENTS
 
-Drop into a large arena, search the environment, and watch for alien and yokai activity. Every match can unfold differently as NPC factions move through the battlefield.
-</details>
+### 1 — EXPLORE
+Drop into a large arena, search the environment, and watch for alien and yokai activity. Faction patrols and territories make different areas feel dangerous in different ways.
 
-<details>
-<summary><strong>GAMEPLAY MOMENT 2 — FIGHT</strong></summary>
+### 2 — FIGHT
+Choose from the expanding Dandadan character roster and use distinct supernatural abilities. Decide when to engage rival players, fight NPC enemies, or use an alien-versus-yokai clash to your advantage.
 
-Choose a character and use their distinct supernatural abilities in fast-paced battles. Players must decide when to engage rivals and when to avoid dangerous NPC encounters.
-</details>
-
-<details>
-<summary><strong>GAMEPLAY MOMENT 3 — SURVIVE</strong></summary>
-
-As the match reaches its final stage, the surviving players are pushed toward a decisive showdown. The last player or team standing wins.
-</details>
+### 3 — SURVIVE
+As the match reaches its final stage, surviving players are pushed toward a decisive showdown. The last player or team standing wins.
 
 ## CORE EXPERIENCE
 
-- **Character-based combat:** recognizable fighters with different powers and play styles.
-- **Player-versus-player battles:** compete against other players in a battle royale arena.
-- **Living supernatural arena:** NPC aliens and yokai add threats beyond other players.
-- **High-pressure survival:** adapt as the match progresses and the battlefield narrows.
+- **Expanded character roster:** A growing selection of Dandadan characters from the anime and manga, each with their own powers and play style.
+- **Player-versus-player battles:** Compete against other players in a battle royale arena.
+- **Living supernatural arena:** Multiple alien and yokai NPC types create threats beyond other players.
+- **Faction conflict:** Alien and yokai enemies can encounter and fight each other.
+- **High-pressure survival:** Adapt as the match progresses and the battlefield narrows.
 
 ## DESIGN INSPIRATION
 
 | Reference game | What this project takes as inspiration |
 |---|---|
-| *My Hero Ultra Rumble* | Anime-inspired character abilities and arena combat |
+| *My Hero Ultra Rumble* | Anime-inspired character abilities, a broad playable roster, and arena combat |
 | *Fortnite* | Battle royale pacing, map exploration, and survival pressure |
 | *JoJo's Bizarre Adventure: Last Survivor* | Third-person anime battle royale and distinctive character powers |
 
-**Our own identity:** the combination of human competitors and active alien/yokai NPC factions in one Dandadan-inspired arena.
+**Our own identity:** the combination of a broad Dandadan character roster and active alien/yokai NPC factions that can also fight one another.
 
 ---
 
 ### VISUAL REFERENCE & RIGHTS NOTE
-The character images above are official DANDADAN character artwork hosted on the [official anime character page](https://anime-dandadan.com/en/character/). DANDADAN is © Yukinobu Tatsu / SHUEISHA / DANDADAN Production Committee. This is a fan-made, non-commercial school planning project and is not an official game or affiliated with the rights holders.
+The character images used in the user's submitted visual materials are their chosen visual references. DANDADAN is © Yukinobu Tatsu / SHUEISHA / DANDADAN Production Committee. This is a fan-made, non-commercial school planning project and is not an official game or affiliated with the rights holders.
 
 **Studio:** DIVIDED SPIRIT GAMES  
 **Slogan:** TWO WORLDS. ONE SPIRIT.
