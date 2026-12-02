@@ -75,3 +75,18 @@ Define two major enemy factions — **Aliens** and **Yokai** — and give each f
 The project will keep its larger character-roster ambition, including characters introduced in the manga. The selected improvement is **not** to reduce the roster or scope. It is to define the enemy factions and their different behaviors, effects, and combat styles before implementation.
 
 **Status:** Design plan added. Enemy AI and combat have not yet been implemented or tested in a playable game.
+
+
+## Three weaknesses identified in the plan
+
+Before choosing the improvement, the team identified these three design weaknesses:
+
+1. **The game's unique identity needed more definition.** The project takes inspiration from *My Hero Ultra Rumble* and other battle royale games, so it needed a clearer explanation of what makes this Dandadan concept stand apart. The planned answer is to make the alien and yokai factions an active, distinctive part of the match rather than generic background enemies.
+2. **NPC alien and yokai behavior was not fully developed.** The earlier plan named the two factions but did not define their enemy types, behaviors, combat styles, or special effects. This was the weakness selected to fix.
+3. **The match structure needed more detail.** Important details still need decisions, including solo versus team formats, how players enter the arena, how the danger zone progresses, and how NPC encounters affect the final stage.
+
+## Selected weakness and reason for choosing it
+
+The team chose **Weakness 2: NPC alien and yokai behavior was not fully developed**. This was selected because NPC aliens and yokai are a central feature that distinguishes the game. Defining their factions, multiple enemy types, unique effects, and combat behaviors makes that feature more concrete and gives the design and programming teams a clearer direction.
+
+The other two weaknesses remain design questions to address as the project develops. The selected fix does not mean they have already been solved.
