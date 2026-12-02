@@ -1,0 +1,131 @@
+# Dandadan: YOKAI VS ALIENS!
+## Divided Spirit Games — Studio Planning Project
+
+> **Two Worlds. One Spirit.**
+
+This repository contains the planning materials for a proposed 3D anime-style battle royale inspired by the character-based combat of *My Hero Ultra Rumble*, the battle royale format of *Fortnite*, and *JoJo's Bizarre Adventure: Last Survivor*. **This is a game-planning project, not a playable game or a request to write game code.**
+
+## Project decisions
+
+| Item | Current decision |
+|---|---|
+| Studio name | Divided Spirit Games |
+| Game title | **Dandadan: YOKAI VS ALIENS!** |
+| Genre | Anime battle royale |
+| Intended audience | Ages 13 and up |
+| Platforms | PC and console |
+| Visual direction | 3D anime style, similar in broad visual direction to *My Hero Ultra Rumble* |
+| Main objective | Be the last player standing |
+| Multiplayer premise | Human players compete in the same match while also encountering and fighting computer-controlled NPC enemies |
+| Signature difference | NPC aliens and yokai are active threats in matches alongside human opponents |
+
+## Studio identity
+
+**Chosen direction: Divided Mask.**
+
+- **Emblem:** A vertically split, finely detailed mask. The left half represents yokai; the right half represents aliens.
+- **Colors:** Purple on the yokai side, green on the alien side, with black and white/metallic neutral details.
+- **Look:** Match the user's selected reference: a compact, elegant mask illustration with fine linework and a clean black background—not a bulky cartoon or oversized esports mascot.
+- **Slogan:** **Two Worlds. One Spirit.**
+
+## Game concept
+
+Players enter a supernatural battle royale arena where they must survive against other human players and NPC aliens and yokai. The game should combine character-based combat and distinctive supernatural abilities with the pressure and survival decisions of a battle royale.
+
+### Core experience goals
+
+1. Make each playable character feel distinct through their abilities and combat style.
+2. Keep the battle royale objective clear: survive and be the last player standing.
+3. Make NPC aliens and yokai meaningful combatants, not just background decoration.
+4. Create moments where fighting NPCs and fighting human opponents affect each other.
+5. Deliver a readable, responsive 3D anime combat experience on PC and console.
+
+### Design questions still open
+
+- Whether matches support solo play, teams, or both.
+- Whether NPC factions are always hostile or whether some can temporarily become allies.
+- The final roster, map, match size, and exact NPC behaviors.
+- Whether the two cut mechanics below return in later updates.
+
+## Game comparisons
+
+| Reference game | What this project can learn | How this project should differ |
+|---|---|---|
+| *My Hero Ultra Rumble* | Character-focused anime combat, distinct abilities, and multiplayer battles. | Use Dandadan's yokai/alien setting and make NPC factions a central part of match flow. |
+| *Fortnite* | Battle royale pacing, map traversal, survival pressure, and replayable matches. | Focus on supernatural character combat rather than building as a defining mechanic. |
+| *JoJo's Bizarre Adventure: Last Survivor* | Translating an anime franchise into third-person battle royale combat with distinctive character powers. | Develop its own NPC alien/yokai encounters and Dandadan-inspired identity. |
+
+These are design references, not features to copy. The project's distinctive hook is the interaction between human opponents and NPC alien/yokai enemies.
+
+## Example player profiles
+
+### Alex — Competitive Fighter
+
+- **Age:** 17
+- **Platform:** PC
+- **Player type:** Competitive
+- **Interests:** Multiplayer competition, mastering characters, learning combos and special abilities, and playing with friends.
+- **Wants from the game:** Fast-paced battles, balanced characters, responsive controls, and rewarding combat.
+- **Needs:** Fair matchmaking, clear combat feedback, and abilities with understandable strengths and weaknesses.
+- **Possible frustration:** Overpowered characters, unfair matchmaking, or NPCs interrupting competitive fights too often.
+
+### Jordan — Exploration Enthusiast
+
+- **Age:** 15
+- **Platform:** Console
+- **Player type:** Explorer
+- **Interests:** Discovering locations, fighting unusual monsters, unlocking cosmetics, and exploring supernatural worlds.
+- **Wants from the game:** Interesting alien and yokai encounters and unpredictable matches.
+- **Needs:** Distinct NPC enemy types, interesting map locations, exploration rewards, and unique character abilities.
+- **Possible frustration:** Repetitive matches, limited exploration, or NPC enemies that all behave the same way.
+
+### What the profiles mean for design
+
+The game should balance fair player-versus-player combat for competitive players with interesting NPC encounters and exploration for players who enjoy discovery.
+
+## Step 4 — Set limits: feature list
+
+### Five must-have features for the initial version
+
+1. **Playable Dandadan characters:** A roster of characters with distinct abilities, attacks, strengths, and weaknesses.
+2. **Battle royale arena:** A large map and survival structure that brings players into conflict; a shrinking danger zone is a proposed way to keep matches moving.
+3. **NPC alien and yokai enemies:** Computer-controlled enemies appear in the arena and create additional challenges.
+4. **Supernatural combat:** Character-specific powers, special attacks, dodging, and close-range combat.
+5. **Multiplayer and victory system:** Human players compete in a match with a clear last-player-standing victory condition.
+
+### Three features that can wait
+
+1. **Ranked mode:** Competitive matchmaking and player rankings.
+2. **More maps:** Additional locations inspired by the Dandadan setting.
+3. **Cosmetics and customization:** Alternate outfits, appearances, and victory animations.
+
+### Two features cut from the initial version
+
+These ideas are excluded from the first release because they add substantial systems and balancing work. Whether they should be saved as possible future updates is **not yet decided**.
+
+1. **Enemy Ability Fusion:** Defeat certain NPC enemies and absorb or fuse their abilities with the player's own character powers. This would require careful ability-combination rules and extensive balance testing.
+2. **Custom Supernatural Weaponry:** Collect materials found around the map and use them to create supernatural weapons. This would add resource collection, crafting, weapon design, and another layer of balancing.
+
+## Assignment progress
+
+| Assignment section | Status |
+|---|---|
+| 1. Studio identity | Direction selected: Divided Mask; purple/green palette; slogan selected. |
+| 2. One-page visual game idea sheet | Not yet drafted. |
+| 3. Player profiles and game comparisons | Two profiles and three comparisons drafted here. |
+| 4. Feature limits | Five must-haves, three later features, and two initial-release cuts drafted here. |
+| 5. Three-moment picture strip | Not yet drafted. |
+| 6. Eight studio jobs and 12-task work board | Not yet drafted. |
+| 7. Challenge the plan and choose one fix | Not yet completed. |
+
+## Studio jobs to plan
+
+The assignment asks for eight studio roles: **design, code, art, sound, testing, ads/marketing, player support, and project management.** A role chart and task owners will be added in the work-planning section.
+
+## Planning principles
+
+- Keep the first version focused and achievable.
+- Preserve the user's chosen game concept and creative decisions.
+- Treat inspirations as references, not as a blueprint to copy.
+- Clearly label undecided ideas rather than silently making them final.
+- This repository is for the planning deliverables and pictures; it does not contain a playable game.
