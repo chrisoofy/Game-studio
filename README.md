@@ -43,8 +43,8 @@ Players enter a supernatural battle royale arena where they must survive against
 ### Design questions still open
 
 - Whether matches support solo play, teams, or both.
-- Whether NPC factions are always hostile or whether some can temporarily become allies.
-- The final roster, map, match size, and exact NPC behaviors.
+- The final roster, map, match size, and exact match structure.
+- The specific Dandadan manga characters to include in the expanded roster.
 - Whether the two cut mechanics below return in later updates.
 
 ## Game comparisons
@@ -87,9 +87,9 @@ The game should balance fair player-versus-player combat for competitive players
 
 ### Five must-have features for the initial version
 
-1. **Playable Dandadan characters:** A roster of characters with distinct abilities, attacks, strengths, and weaknesses.
+1. **Playable Dandadan character roster:** A broad, expandable roster drawing from the anime and manga, with each playable character having distinct abilities, attacks, strengths, and weaknesses. Momo, Okarun, Aira, and Jiji are examples of characters, not the complete roster.
 2. **Battle royale arena:** A large map and survival structure that brings players into conflict; a shrinking danger zone is a proposed way to keep matches moving.
-3. **NPC alien and yokai enemies:** Computer-controlled enemies appear in the arena and create additional challenges.
+3. **NPC alien and yokai enemies:** Multiple computer-controlled enemy types from both factions appear in the arena and create additional challenges.
 4. **Supernatural combat:** Character-specific powers, special attacks, dodging, and close-range combat.
 5. **Multiplayer and victory system:** Human players compete in a match with a clear last-player-standing victory condition.
 
@@ -111,20 +111,20 @@ These ideas are excluded from the first release because they add substantial sys
 | Assignment section | Status |
 |---|---|
 | 1. Studio identity | Direction selected: Divided Mask; purple/green palette; slogan selected. |
-| 2. One-page visual game idea sheet | Not yet drafted. |
-| 3. Player profiles and game comparisons | Two profiles and three comparisons drafted here. |
-| 4. Feature limits | Five must-haves, three later features, and two initial-release cuts drafted here. |
-| 5. Three-moment picture strip | Not yet drafted. |
-| 6. Eight studio jobs and 12-task work board | Not yet drafted. |
-| 7. Challenge the plan and choose one fix | Not yet completed. |
+| 2. One-page visual game idea sheet | Visual asset supplied by user; concept and content documented in `planning/02-game-idea-sheet.md`. |
+| 3. Player profiles and game comparisons | Two profiles and three comparisons completed. |
+| 4. Feature limits | Five must-haves, three later features, and two initial-release cuts documented. |
+| 5. Three-moment picture strip | User-provided visual asset supplied; use the uploaded visual for the submission. |
+| 6. Eight studio jobs and 12-task work board | Completed in `planning/06-studio-jobs-and-work-board.md`. |
+| 7. Challenge the plan and choose one fix | Three weaknesses documented; selected enemy-faction behavior fix detailed in `planning/07-enemy-factions-and-behavior.md`. |
 
-## Studio jobs to plan
+## Studio jobs
 
-The assignment asks for eight studio roles: **design, code, art, sound, testing, ads/marketing, player support, and project management.** A role chart and task owners will be added in the work-planning section.
+The eight studio roles are **design, code, art, sound, testing, ads/marketing, player support, and project management.** The job chart and 12-task work board are in `planning/06-studio-jobs-and-work-board.md`.
 
 ## Planning principles
 
-- Keep the first version focused and achievable.
+- Keep the first version focused while allowing the planned playable roster to grow beyond the four example characters.
 - Preserve the user's chosen game concept and creative decisions.
 - Treat inspirations as references, not as a blueprint to copy.
 - Clearly label undecided ideas rather than silently making them final.
