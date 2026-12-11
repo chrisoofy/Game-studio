@@ -129,3 +129,27 @@ The eight studio roles are **design, code, art, sound, testing, ads/marketing, p
 - Treat inspirations as references, not as a blueprint to copy.
 - Clearly label undecided ideas rather than silently making them final.
 - This repository is for the planning deliverables and pictures; it does not contain a playable game.
+
+
+## Visual, gameplay-concept, and sales-pitch assignment
+
+The next assignment extends the planning work into a consistent visual identity, concept screens, a fake-gameplay video, and sales materials. These are still **concept deliverables**, not a playable game.
+
+| New assignment step | Repository material |
+|---|---|
+| 1. Set the look | [Visual style guide](planning/08-visual-style-guide.md) — compares three directions and selects **A — Divided Night**, using the established purple/yokai and green/alien palette. |
+| 2. Make nine art pieces | [Nine-piece art checklist](planning/09-nine-art-pieces.md) — tracks the logo, square icon, wide ad, two character designs, two useful objects, and two backgrounds while preserving approved existing visuals. |
+| 3. Make three pretend screens | [Concept screens](planning/10-concept-screens.md) — main menu, normal play, and tense moment, each labeled “Game idea — not actual gameplay.” |
+| 4. Plan fake gameplay | [30–45 second video plan](planning/11-fake-gameplay-video-plan.md) — six shots showing action, a player choice, feedback, and a result. |
+| 5. Finish the video | The video plan includes motion, consistency, text, sound, review, and MP4 export checks. The actual MP4 remains to be produced with an available video tool. |
+| 6. Make sales pictures | [Store page and press kit](planning/12-store-page-and-press-kit.md) — store-page copy, two thumbnail concepts, one-page press-sheet copy, and a fictional contact placeholder. |
+| 7. Try the sales pitch | [Classmate feedback sheet](planning/13-sales-pitch-feedback.md) — records real feedback and one revision after the presentation. |
+
+### Production status notes
+
+- The selected style is **Divided Night**: near-black backgrounds, purple/yokai accents, green/alien accents, pale text, bold readable title lettering, and clean sans-serif UI.
+- The nine-piece file is a checklist; it does not claim that all nine individual exports are finished.
+- The three screen files describe the required layouts and feedback; the final screen images still need to be exported.
+- The storyboard is a six-shot plan for a 36-second video. It is not the finished MP4.
+- The feedback sheet is intentionally blank until a classmate has seen the pitch. No feedback is fabricated.
+- The concept art generated for this work is supplied separately in the accompanying pitch-additions package; it is not yet stored as image files in this repository.
