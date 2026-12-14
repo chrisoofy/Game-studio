@@ -7,9 +7,15 @@
 
 This is a lean professional indie-studio planning budget for the proposed 18-month production schedule. It is not a vendor quote, a funding commitment, or evidence that staff have been hired. Salary and operating amounts are estimates and should be replaced with actual quotes before a real production begins.
 
+## Founder’s combined responsibilities — important budget explanation
+
+**I, the founder of Divided Spirit Games, will personally perform both the Game Design Lead role and the Producer / Project Manager role. These are not two separate hires in this budget.** I will be responsible for both the creative/gameplay design decisions and the project schedule, coordination, deadlines, and production management.
+
+For that reason, the budget combines the two positions into one **Studio Director (Owner)** role and reduces the modeled labor allocation for each original role by 50%. The combined owner allocation is **$133,250**, rather than the **$266,500** that would have been budgeted for two separate full-cost positions. This is why the staffing budget and overall project total are lower. The other six roles remain separately budgeted.
+
 ## 1. People and time
 
-The studio still has eight areas of responsibility, but the owner will personally combine the Game Design Lead and Producer / Project Manager duties. To reflect that owner-led structure, the budget allocates half of the original planned salary cost to each of those two roles and combines them into one Studio Director (Owner) position. The other six roles remain separate. This reduces the number of separately paid positions from eight to seven. Planned time reflects the 12-task schedule. Annual salary assumptions are converted to hourly equivalents using 2,080 working hours per full-time year.
+The studio still has eight areas of responsibility, but I, as the founder/owner, will personally carry out the Game Design Lead and Producer / Project Manager duties. To reflect that owner-led structure, the budget allocates half of the original planned salary cost to each of those two roles and combines them into one Studio Director (Owner) position. The other six roles remain separate. This reduces the number of separately paid positions from eight to seven. Planned time reflects the 12-task schedule. Annual salary assumptions are converted to hourly equivalents using 2,080 working hours per full-time year.
 
 | Studio role | Estimated annual salary | Hourly equivalent | Planned time | Estimated labor cost |
 |---|---:|---:|---:|---:|
