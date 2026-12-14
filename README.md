@@ -191,65 +191,98 @@ See [Step 2 — Professional Development Budget](planning/16-step-2-professional
 **I, as the founder/owner, will personally perform both the Game Design Lead and Producer / Project Manager roles.** I will handle game design and creative decisions as well as project scheduling, coordination, deadlines, and production management. These are not two separate hires. The Step 2 budget therefore combines them into one Studio Director (Owner) position and uses half of each original role's modeled salary allocation. The combined allocation is $133,250 instead of $266,500 for two separately budgeted roles, explaining the reduced staffing cost and revised project total of **$1,491,742 USD**.
 
 
-## Business planning assignment — Step 3: pricing, platform fees, and sales math
+## Business planning assignment — Step 3: pricing, platform fees, sales math
 
 **Selected business model:** Free-to-play on PC, PlayStation, and Xbox, with a simultaneous launch planned. The base game is free; revenue comes from optional in-game purchases. Core play should remain accessible without spending.
 
 ### Character pity fairness target
 
-The proposed pity requirement for a newly released character is **30% lower than the chosen My Hero Ultra Rumble comparison benchmark**. For the assignment's illustrative example, if MHUR requires 2,000 units of currency, this game would require **1,400 units** (2,000 × 0.70). The 2,000-unit figure is an illustrative comparison, not a verified current MHUR rate. The 1,400-unit target is a design target, not a finalized currency economy. The eventual economy should clearly disclose pity progress and allow players to earn currency through gameplay; the exact free-currency earning rate remains to be balanced.
+The proposed pity requirement for a newly released character is **30% lower than the selected My Hero Ultra Rumble comparison benchmark**. For the assignment's illustrative example, if MHUR requires 2,000 currency units, this game would require **1,400 units** (2,000 × 0.70). The 2,000-unit figure is illustrative, not a verified current MHUR rate; 1,400 is a proposed design target, not a finalized economy. The exact free-currency earning rate remains to be balanced.
 
-### Purchase pricing choices and selected approach
+### Seven optional currency purchase tiers
 
-Two optional-purchase approaches were compared:
+The selected shop uses the following U.S. MHUR comparison pack prices and currency quantities. These are proposed comparison benchmarks; regional/platform prices and availability can vary.
 
-1. **Single standard purchase tier:** focus on a $9.99 optional cosmetic/currency bundle. This is simple to communicate, but gives players fewer low-cost entry points.
-2. **Tiered optional purchases — selected:** offer a $4.99 entry-level cosmetic/currency pack and a $9.99 larger bundle. This gives players a lower-cost option while retaining a higher-value option. Neither purchase is required to play or compete.
+| Price | Currency quantity |
+|---:|---:|
+| $4.99 | 2,450 |
+| $9.99 | 5,000 |
+| $24.99 | 13,000 |
+| $44.99 | 24,500 |
+| $59.99 | 34,000 |
+| $74.99 | 44,000 |
+| $99.99 | 61,000 |
 
-These are planning examples, not final store prices or finalized currency pack contents.
+### Platform deductions and studio revenue retention
 
-### Platforms and store-fee assumptions
+For the classroom model, the baseline assumes a 30% platform/store deduction, leaving **70% of the transaction revenue for the studio**. The stress case assumes a 35% deduction, leaving **65%**. These percentages are **revenue-retention rates after the modeled platform deduction—not profit margins**. They describe the share retained before paying server hosting, staff, marketing, taxes, licensing, refunds, chargebacks, and other business expenses. Actual platform terms vary; the 30%/35% assumptions are simplified planning scenarios, not confirmed identical contracts across Steam, PlayStation, and Xbox.
 
-The planned launch is simultaneous across PC, PlayStation, and Xbox. For a simple, conservative classroom model, use a **30% baseline platform/store share** and assume the studio retains **70%** of the applicable transaction revenue. Use a **35% effective-deduction stress case** (studio retains 65%) to test a less favorable outcome.
+### Development-budget break-even
 
-The 30% figure is a planning assumption across platforms, not a claim that every platform has identical public terms. Steam's official documentation describes revenue-share payments based on net revenue after applicable adjustments; Microsoft's published Xbox agreement specifies 30% for Xbox console games and certain non-subscription in-app products. PlayStation commercial terms are negotiated and are not confirmed here. Actual contracts, tax treatment, refunds, chargebacks, regional pricing, and platform-specific rules must be checked before launch.
+The Step 2 professional development budget is **$1,491,742 USD**. The following counts estimate how many purchases at a single tier would be needed to recover that development budget after the modeled platform deduction. They are purchase transactions, not unique players.
 
-### Sales and break-even calculations
+| Purchase price | Transactions at 70% retained | Transactions at 65% retained |
+|---:|---:|---:|
+| $4.99 | 427,067 | 459,918 |
+| $9.99 | 213,320 | 229,729 |
+| $24.99 | 85,277 | 91,837 |
+| $44.99 | 47,368 | 51,012 |
+| $59.99 | 35,524 | 38,257 |
+| $74.99 | 28,418 | 30,604 |
+| $99.99 | 21,313 | 22,953 |
 
-The Step 2 professional development budget is **$1,491,742 USD**. The following simple calculations assume every purchase is at the stated example price and apply only the modeled platform deduction. They do not include additional operating costs, IP licensing/royalties, taxes not already excluded, refunds, chargebacks, or post-launch support beyond the existing estimate.
+Formula: **break-even transactions = cost to recover ÷ (purchase price × studio revenue-retention rate)**, rounded up to the next whole transaction.
 
-| Example purchase | Player price | Studio share at 30% fee | Studio share at 35% deduction |
-|---|---:|---:|---:|
-| Entry-level pack | $4.99 | $3.493 (about $3.49) | $3.2435 (about $3.24) |
-| Larger bundle | $9.99 | $6.993 (about $6.99) | $6.4935 (about $6.49) |
+### Recurring server and online-service budget — 20,000 daily active players
 
-| Example transaction type | Transactions to recover $1,491,742 at 30% fee | Transactions at 35% deduction |
-|---|---:|---:|
-| $4.99 purchases | 427,067 | 459,918 |
-| $9.99 purchases | 213,320 | 229,729 |
+For planning purposes, the target is **20,000 daily active players (DAU)** across PC, PlayStation, and Xbox. DAU does not mean 20,000 players are online at the same time. The reference workload used here assumes approximately **3,000 peak concurrent players (CCU)**, 200,000 monthly active players, and about one hour of play per daily active player.
 
-Formula: **break-even transactions = project budget ÷ studio revenue per transaction**, rounded up to the next whole transaction. These are transactions, not unique players; one player may make multiple purchases, and many players may never spend.
+A published AWS-based example for that workload estimates a monthly backend/infrastructure bill of approximately **$8,325 USD**. Its example includes game-session hosting, gameplay network traffic, matchmaking/API services, account and inventory databases, leaderboard cache, monitoring/logs, storage, and patch/asset delivery. For this project's early planning, the README uses a rounded **$10,400 per month operating allowance**, adding roughly 25% above that reference estimate to provide a preliminary cushion for multi-region coverage, cross-platform operations, and cost variation. This is a planning allowance, not a vendor quote or a guaranteed bill.
+
+| Server operating estimate | Amount |
+|---|---:|
+| Reference workload estimate (20,000 DAU / about 3,000 peak CCU) | About $8,325/month |
+| Proposed planning allowance | **$10,400/month** |
+| Twelve months at the planning allowance | **$124,800/year** |
+
+The estimate assumes the platforms share a common cross-platform game backend where permitted; it does **not** assume three completely separate dedicated-server fleets. Platform identity, matchmaking, certification, compliance, and commercial requirements may create additional costs. Actual server sizing depends on match size, session length, regions, network traffic, game-server performance, patch sizes, and peak concurrency. AWS specifically identifies peak CCU, sessions per instance, players per session, idle capacity, instance type, and data transfer as key cost inputs. The architecture and monthly estimate must be recalculated once the game's technical design is known.
+
+### Purchase transactions needed to cover server operations
+
+The next table shows how many purchases at one tier would be needed to cover **one month** of the $10,400 server allowance. It is separate from the development-budget break-even table above.
+
+| Purchase price | Monthly server break-even at 70% retained | Monthly server break-even at 65% retained |
+|---:|---:|---:|
+| $4.99 | 2,978 | 3,207 |
+| $9.99 | 1,488 | 1,602 |
+| $24.99 | 595 | 641 |
+| $44.99 | 331 | 356 |
+| $59.99 | 248 | 267 |
+| $74.99 | 199 | 214 |
+| $99.99 | 149 | 161 |
+
+To cover **a full year** of server operations ($124,800) at one tier:
+
+| Purchase price | Annual server break-even at 70% retained | Annual server break-even at 65% retained |
+|---:|---:|---:|
+| $4.99 | 35,729 | 38,477 |
+| $9.99 | 17,847 | 19,220 |
+| $24.99 | 7,135 | 7,684 |
+| $44.99 | 3,963 | 4,268 |
+| $59.99 | 2,972 | 3,201 |
+| $74.99 | 2,378 | 2,561 |
+| $99.99 | 1,784 | 1,921 |
+
+These counts assume all purchases are made at the same tier and exclude the development budget and all other operating expenses. In practice, players will buy a mix of tiers, some will not spend, and some will make multiple purchases. The actual operating break-even must use the real sales mix and actual platform deductions.
 
 ### Decision and caveats
 
-The selected approach is **free-to-play with tiered optional purchases**, a 30% baseline fee assumption, and a 35% stress test. The 1,400-currency illustrative pity target is intended to make new characters more attainable than the comparison example. No paid character should be required to access the base game. Dandadan is third-party intellectual property; commercial release requires rights-holder permission, and licensing advances/royalties are not included in the current budget or break-even math.
+The selected approach is **free-to-play with seven optional currency tiers**, a proposed 1,400-currency pity target in the illustrative comparison, and a 30% baseline / 35% stress-case platform deduction. The base game should remain playable without purchases. Dandadan is third-party intellectual property; commercial release requires rights-holder permission, and licensing advances/royalties are not included in these calculations.
 
-Sources for fee assumptions:
+Sources and estimation references:
 - Steamworks, [Reporting and Payments FAQ](https://partner.steamgames.com/doc/finance/payments_salesreporting/faq).
 - Microsoft, [App Developer Agreement](https://learn.microsoft.com/en-us/legal/windows/agreements/app-developer-agreement).
 - PlayStation, [PlayStation Partners](https://partners.playstation.net/) (commercial arrangements are handled through partner agreements).
-
-
-### Step 3 update — six optional currency purchase tiers
-
-The selected free-to-play model now includes six proposed optional currency purchase prices: **$4.99, $9.99, $19.99, $39.99, $59.99, and $99.99**. The currency amount and any bulk-purchase bonus for each tier remain to be balanced around the proposed 1,400-currency character pity target. The six tiers are not required to play. See [Step 3 — Pricing and Sales Plan](planning/17-step-3-pricing-and-sales.md) for the platform-fee assumptions and updated break-even math.
-
-
-### Step 3 update — MHUR-matched currency pack quantities
-
-The six proposed currency tiers now match six standard U.S. MHUR Hero Crystal pack benchmarks: **$4.99 / 2,450; $9.99 / 5,000; $24.99 / 13,000; $44.99 / 24,500; $59.99 / 34,000; and $99.99 / 61,000**. The proposed character pity target remains 30% lower in currency (illustrative 1,400 versus 2,000). The $74.99 / 44,000-crystal MHUR pack is omitted to keep this proposal to six tiers. See [Step 3 — Pricing and Sales Plan](planning/17-step-3-pricing-and-sales.md) for assumptions, sources, and updated break-even math.
-
-
-### Step 3 update — seventh currency tier added
-
-At the user's request, the **$74.99 / 44,000-currency** MHUR comparison pack is included. The shop now has seven proposed tiers: **$4.99 / 2,450; $9.99 / 5,000; $24.99 / 13,000; $44.99 / 24,500; $59.99 / 34,000; $74.99 / 44,000; and $99.99 / 61,000**. The 30%-lower pity target remains unchanged. Break-even estimates for the added $74.99 tier are 28,418 transactions under the 30% fee assumption and 30,604 under the 35% stress case.
+- PlayStation Store, [My Hero Ultra Rumble add-ons and Hero Crystal pack quantities](https://store.playstation.com/en-us/product/UP0700-CUSA27946_00-HEROVSGAME000000).
+- C3X, [Multiplayer backend cost example: 20,000 daily players and 3,000 peak concurrent players](https://c3x.dev/blog/cost-to-run-multiplayer-game-backend/). Used as a reference scenario, not a vendor quote.
+- AWS, [Amazon GameLift Servers pricing estimate inputs](https://docs.aws.amazon.com/gameliftservers/latest/developerguide/gamelift-calculator.html). AWS notes that peak CCU, session capacity, player count per session, idle buffer, instance mix, and data transfer affect the estimate.
