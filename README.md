@@ -184,3 +184,8 @@ See [Step 2 — Professional Development Budget](planning/16-step-2-professional
 The founder/owner will serve as both Game Design Lead and Producer / Project Manager, combined into one Studio Director (Owner) position. The budget allocates half of each former role's planned salary cost to this combined position. The revised professional 18-month project estimate is **$1,491,742 USD**, including a 15% contingency reserve. The other six roles and non-payroll assumptions remain unchanged.
 
 See [Step 2 — Professional Development Budget](planning/16-step-2-professional-budget.md) and [Step 1 — Team and 18-month schedule](planning/06-studio-jobs-and-work-board.md).
+
+
+### Founder’s responsibilities and budget explanation
+
+**I, as the founder/owner, will personally perform both the Game Design Lead and Producer / Project Manager roles.** I will handle game design and creative decisions as well as project scheduling, coordination, deadlines, and production management. These are not two separate hires. The Step 2 budget therefore combines them into one Studio Director (Owner) position and uses half of each original role's modeled salary allocation. The combined allocation is $133,250 instead of $266,500 for two separately budgeted roles, explaining the reduced staffing cost and revised project total of **$1,491,742 USD**.
