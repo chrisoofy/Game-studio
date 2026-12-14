@@ -10,10 +10,10 @@ The proposed pity requirement for a newly released character is **30% lower than
 
 Two optional-purchase approaches were compared:
 
-1. **Single standard purchase tier:** focus on a $9.99 optional cosmetic/currency bundle. This is simple to communicate, but gives players fewer low-cost entry points.
-2. **Tiered optional purchases — selected:** offer a $4.99 entry-level cosmetic/currency pack and a $9.99 larger bundle. This gives players a lower-cost option while retaining a higher-value option. Neither purchase is required to play or compete.
+1. **Single standard purchase tier:** focus on one $9.99 optional currency bundle. This is simple to communicate, but gives players fewer spending choices.
+2. **Six-tier currency shop — selected:** offer six optional purchase amounts: **$4.99, $9.99, $19.99, $39.99, $59.99, and $99.99**. This creates entry-level, mid-range, and high-value options for different player budgets. The game remains free to play, and purchases are not required to access the core game.
 
-These are planning examples, not final store prices or finalized currency pack contents.
+These six prices are proposed planning tiers, not confirmed store listings. The amount of in-game currency in each pack, any bulk-purchase bonus, and the exact currency-to-dollar exchange rate remain undecided and should be balanced around the 1,400-currency pity target.
 
 ### Platforms and store-fee assumptions
 
@@ -25,15 +25,23 @@ The 30% figure is a planning assumption across platforms, not a claim that every
 
 The Step 2 professional development budget is **$1,491,742 USD**. The following simple calculations assume every purchase is at the stated example price and apply only the modeled platform deduction. They do not include additional operating costs, IP licensing/royalties, taxes not already excluded, refunds, chargebacks, or post-launch support beyond the existing estimate.
 
-| Example purchase | Player price | Studio share at 30% fee | Studio share at 35% deduction |
+| Currency tier | Player price | Studio keeps at 30% fee (70%) | Studio keeps at 35% deduction (65%) |
 |---|---:|---:|---:|
-| Entry-level pack | $4.99 | $3.493 (about $3.49) | $3.2435 (about $3.24) |
-| Larger bundle | $9.99 | $6.993 (about $6.99) | $6.4935 (about $6.49) |
+| 1 | $4.99 | about $3.49 | about $3.24 |
+| 2 | $9.99 | about $6.99 | about $6.49 |
+| 3 | $19.99 | about $13.99 | about $12.99 |
+| 4 | $39.99 | about $27.99 | about $25.99 |
+| 5 | $59.99 | about $41.99 | about $38.99 |
+| 6 | $99.99 | about $69.99 | about $64.99 |
 
-| Example transaction type | Transactions to recover $1,491,742 at 30% fee | Transactions at 35% deduction |
+| Purchase tier | Transactions to recover $1,491,742 at 30% fee | Transactions at 35% deduction |
 |---|---:|---:|
-| $4.99 purchases | 427,067 | 459,918 |
-| $9.99 purchases | 213,320 | 229,729 |
+| $4.99 | 427,067 | 459,918 |
+| $9.99 | 213,320 | 229,729 |
+| $19.99 | 106,607 | 114,807 |
+| $39.99 | 53,290 | 57,390 |
+| $59.99 | 35,524 | 38,257 |
+| $99.99 | 21,313 | 22,953 |
 
 Formula: **break-even transactions = project budget ÷ studio revenue per transaction**, rounded up to the next whole transaction. These are transactions, not unique players; one player may make multiple purchases, and many players may never spend.
 
