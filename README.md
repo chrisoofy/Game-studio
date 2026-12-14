@@ -286,3 +286,27 @@ Sources and estimation references:
 - PlayStation Store, [My Hero Ultra Rumble add-ons and Hero Crystal pack quantities](https://store.playstation.com/en-us/product/UP0700-CUSA27946_00-HEROVSGAME000000).
 - C3X, [Multiplayer backend cost example: 20,000 daily players and 3,000 peak concurrent players](https://c3x.dev/blog/cost-to-run-multiplayer-game-backend/). Used as a reference scenario, not a vendor quote.
 - AWS, [Amazon GameLift Servers pricing estimate inputs](https://docs.aws.amazon.com/gameliftservers/latest/developerguide/gamelift-calculator.html). AWS notes that peak CCU, session capacity, player count per session, idle buffer, instance mix, and data transfer affect the estimate.
+
+## Business planning assignment — Step 5: release checklist
+
+The release kit includes a planned nine-item checklist for preparing, launching, and supporting **Dandadan: YOKAI VS ALIENS!**. This plan assumes Divided Spirit Games is already contracted and authorized to develop the officially licensed game. The checklist records future actions; it does not claim that the game has already launched or that these tasks are complete.
+
+### Before release
+
+1. **Confirm contract and licensing compliance:** Verify that the project, game content, store listings, and promotional materials meet the agreed licensing, publisher, and rights-holder requirements.
+2. **Complete testing and quality assurance:** Run gameplay, multiplayer, cross-platform, server-load, compatibility, and security testing; fix critical issues before launch.
+3. **Prepare launch materials and platform listings:** Finalize approved store pages, platform submissions and approvals, support channels, community guidance, and launch communications.
+
+### Release day
+
+4. **Launch on all planned platforms:** Release on PC, PlayStation, and Xbox according to the approved launch plan; verify that store listings, downloads, updates, and access work correctly.
+5. **Monitor live operations:** Track server health, matchmaking, crashes, performance, and incoming player reports; escalate urgent incidents to the responsible team members.
+6. **Publish launch communications:** Post the approved official launch announcement and make player-support instructions and known-issue information easy to find.
+
+### First week after release
+
+7. **Review player feedback and performance:** Examine bug reports, player feedback, server metrics, crash reports, and stability data across platforms.
+8. **Prioritize and communicate fixes:** Triage issues by severity and player impact, address the highest-priority problems, and communicate confirmed fixes or workarounds.
+9. **Publish a first-week status update:** Summarize launch health, completed fixes, known issues, and the next planned improvements for the community.
+
+These are proposed release-management actions for the business plan. Completion will be tracked during actual production and launch preparation.
