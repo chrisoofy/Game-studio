@@ -378,3 +378,25 @@ Using the provisional 19,800–24,200 monthly paying-user estimate:
 At the expected $25 ARPPU, modeled studio receipts after platform deductions are approximately **$346,500–$423,500/month at 70% retention**, or **$321,750–$393,250/month at 65% retention**. These are receipts before payroll, servers, marketing, taxes, licensing/royalties, refunds, chargebacks, and other operating costs—not profit.
 
 These projections depend on the provisional MAU estimate, the unvalidated 10:1 MAU-to-DAU planning ratio, the 20% payer conversion assumption, and the proposed ARPPU. They are scenarios, not guaranteed outcomes. Next: test operating-cost coverage and build a downside case.
+
+
+### Step 7 financial forecast — 50% audience downside test
+
+The founder approved a downside test that cuts the expected player audience by **50%**, while holding monthly payer conversion at **20%** and expected ARPPU at **$25** constant. This isolates the effect of lower audience size.
+
+| Metric | Expected case | 50% audience downside |
+|---|---:|---:|
+| DAU | 9,900–12,100 | 4,950–6,050 |
+| Provisional MAU | 99,000–121,000 | 49,500–60,500 |
+| Monthly payer conversion | 20% | 20% |
+| Monthly paying users | 19,800–24,200 | 9,900–12,100 |
+| Expected ARPPU | $25 | $25 |
+| Monthly gross revenue | $495,000–$605,000 | **$247,500–$302,500** |
+| Studio receipts at 70% retention | $346,500–$423,500 | **$173,250–$211,750** |
+| Studio receipts at 65% retention | $321,750–$393,250 | **$160,875–$196,625** |
+
+At this downside audience level, the $10,400 monthly server allowance is about 4.6%–6.0% of modeled studio receipts after platform deductions. After that server allowance, approximately $162,850–$201,350/month remains at 70% retention, or $150,475–$186,225/month at 65% retention, before all other costs.
+
+This is a sensitivity test, not a complete worst-case forecast. It holds payer conversion, ARPPU, platform retention, and server allowance constant. Actual server costs may change with traffic. Remaining receipts must cover staff, marketing, taxes, licensing/royalties, refunds, chargebacks, support, and other operating costs. The provisional MAU-to-DAU ratio remains unvalidated.
+
+Next: compare modeled receipts against the complete monthly operating budget and test a more severe case with lower conversion or spending.
