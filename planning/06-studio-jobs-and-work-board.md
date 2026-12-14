@@ -66,3 +66,8 @@ The titles represent planned responsibilities, not confirmed hires. In a small s
 - If a risk occurs, the listed backup plan is used and the Producer updates the schedule.
 
 **Status:** Step 1 planning deliverable complete for the assignment. This is a proposed business and production plan, not evidence of actual hiring, development, testing, or release.
+
+
+## Owner-led leadership structure (budget update)
+
+For the business budget, the founder/owner will cover both the **Game Design Lead** and **Producer / Project Manager** responsibilities as one combined **Studio Director (Owner)** position. The eight studio jobs remain eight areas of responsibility for the assignment, but these two responsibilities are combined under one person rather than budgeted as two separate hires. The other six positions remain separate. The Step 2 budget allocates half of each original role's planned labor cost to the combined owner position.
