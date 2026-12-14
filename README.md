@@ -326,3 +326,20 @@ The simulated publisher review has been completed. The founder's answers to all 
 The selected weakness to improve is **financial viability**. The next task is to build a player-and-revenue forecast that connects the existing development budget, server-cost estimate, free-to-play model, and currency shop. The forecast will distinguish downloads, active players, payer conversion, average spend, repeat purchases, platform deductions, and operating costs, with conservative, expected, and optimistic scenarios.
 
 **Status:** Publisher questions and founder responses documented. Financial forecasting remains in progress.
+
+
+### Step 7 financial forecast — initial audience assumption
+
+The founder's current market estimate is that **My Hero Ultra Rumble has approximately 18,000–22,000 daily active players across all platforms**. This is a founder-provided planning assumption derived from observed concurrent-player estimates, not an independently verified platform-wide statistic. The founder believes the new game could launch strongly because MHUR has demonstrated demand for anime battle royale games and Dandadan has an active anime/manga audience. This is a hypothesis, not a guarantee, and the forecast allows for players who enjoy both games.
+
+The founder selected **55%** as the expected share of that estimated audience for the initial Dandadan planning scenario:
+
+| Scenario | Assumed audience capture | Estimated daily active players |
+|---|---:|---:|
+| Conservative | 40% | 7,200–8,800 DAU |
+| **Expected** | **55%** | **9,900–12,100 DAU** |
+| Optimistic | 80% | 14,400–17,600 DAU |
+
+These preliminary figures are calculated from the 18,000–22,000 baseline. They are not downloads, monthly active users, or verified concurrent-player counts. DAU and CCU must remain separate in the final forecast; the founder's estimate that concurrent activity is similar in scale does not establish a precise peak-CCU figure. Payer conversion, average monthly spend, and revenue/operating-cost scenarios remain to be modeled.
+
+See [Step 7 — Publisher Review](planning/19-step-7-publisher-review.md) for the publisher questions, founder answers, and developing financial forecast.
