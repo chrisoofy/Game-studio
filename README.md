@@ -153,3 +153,13 @@ The next assignment extends the planning work into a consistent visual identity,
 - The storyboard is a six-shot plan for a 36-second video. It is not the finished MP4.
 - The feedback sheet is intentionally blank until a classmate has seen the pitch. No feedback is fabricated.
 - The concept art generated for this work is supplied separately in the accompanying pitch-additions package; it is not yet stored as image files in this repository.
+
+
+## Steps 6–7 — Sales materials and pitch test
+
+| Step | Deliverables | Status |
+|---|---|---|
+| 6. Make the sales pictures | [Sales materials](planning/14-step-6-sales-materials.md) documents two thumbnail concepts, a pretend store page, a one-page press sheet, and the supporting visual exports. | The concept assets are generated and provided in the downloadable upload package. The actual 30–45 second MP4 is still outstanding. |
+| 7. Try the sales pitch | [Sales pitch plan](planning/15-step-7-sales-pitch.md) contains a pitch outline and classmate questions. | The worksheet is ready. The classmate presentation, real feedback, and one revision remain to be completed after the pitch. |
+
+**Submission honesty note:** The sales artwork is concept art, not game screenshots. No classmate feedback has been invented. The project remains a concept and is not a playable game.
