@@ -310,3 +310,10 @@ The release kit includes a planned nine-item checklist for preparing, launching,
 9. **Publish a first-week status update:** Summarize launch health, completed fixes, known issues, and the next planned improvements for the community.
 
 These are proposed release-management actions for the business plan. Completion will be tracked during actual production and launch preparation.
+
+
+## Business planning assignment — Step 6: player support
+
+The player-support plan has been approved. It includes five player FAQs, a reusable bug-report form, a customer-support reply template, three community rules, a first post-launch stability update plan, three accessibility options, and a minimal player-data collection and privacy plan.
+
+See [Step 6 — Player Support](planning/18-step-6-player-support.md). These are proposed policies and features; support operations and accessibility implementation remain future production tasks.
