@@ -163,3 +163,12 @@ The next assignment extends the planning work into a consistent visual identity,
 | 7. Try the sales pitch | [Sales pitch plan](planning/15-step-7-sales-pitch.md) contains a pitch outline and classmate questions. | The worksheet is ready. The classmate presentation, real feedback, and one revision remain to be completed after the pitch. |
 
 **Submission honesty note:** The sales artwork is concept art, not game screenshots. No classmate feedback has been invented. The project remains a concept and is not a playable game.
+
+
+## Business planning assignment — Step 1 completed
+
+The eight studio jobs and 12-task work board have been expanded into an **18-month proposed development schedule**. The updated plan includes time estimates, planned month ranges, task owners, dependencies, stage completion results, and three risks with backup plans.
+
+See [Step 1 — Team and 18-month schedule](planning/06-studio-jobs-and-work-board.md).
+
+**Next:** Step 2 — Build the estimated project budget. All costs and staffing assumptions will be clearly labeled as estimates; no actual staff or vendor costs have been confirmed.
