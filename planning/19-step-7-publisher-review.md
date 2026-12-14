@@ -114,3 +114,19 @@ The founder selected **55%** as the expected audience-capture assumption. The co
 These figures are preliminary scenario estimates, not unique downloads, monthly active users, guaranteed launch-day players, or verified concurrent-player counts. DAU and CCU must be tracked separately in the full operating forecast. The founder's note that CCU is similar in scale is not enough to treat DAU and peak CCU as interchangeable; peak concurrency will need its own measured or explicitly modeled assumption before final server-cost planning.
 
 **Status:** Initial audience baseline and expected capture rate selected. Next financial work: establish a defensible concurrent-player assumption, payer conversion, average monthly spend per paying user, and revenue/operating-cost scenarios.
+
+
+### Monthly payer conversion assumption
+
+The founder selected **20% monthly payer conversion**, defined as the share of unique monthly active users (MAU) who make at least one purchase during a calendar month. The rationale is that summoning banners will remain available throughout the month and the planned content cadence is usually one or two new character releases per month. These recurring character banners are expected to create regular purchase opportunities, but the conversion rate is a planning assumption to validate through player behavior, not a guaranteed result.
+
+For a preliminary estimate only, the existing server-planning model's 10:1 MAU-to-DAU ratio (20,000 DAU to 200,000 MAU) is applied to the new expected DAU range. This produces approximately **99,000–121,000 MAU** and **19,800–24,200 monthly paying users** at 20% conversion. The 10:1 ratio is an inherited planning assumption, not measured retention data; it must be validated and DAU/MAU should be revised when reliable cohort data is available.
+
+| Metric | Low estimate | High estimate |
+|---|---:|---:|
+| Expected DAU | 9,900 | 12,100 |
+| Provisional MAU (10:1 MAU:DAU) | 99,000 | 121,000 |
+| Monthly payer conversion | 20% | 20% |
+| **Estimated monthly paying users** | **19,800** | **24,200** |
+
+**Next financial input:** average monthly spend per paying user (ARPPU), followed by revenue retained after platform deductions and operating-cost coverage.
