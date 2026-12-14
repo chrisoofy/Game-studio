@@ -130,3 +130,32 @@ For a preliminary estimate only, the existing server-planning model's 10:1 MAU-t
 | **Estimated monthly paying users** | **19,800** | **24,200** |
 
 **Next financial input:** average monthly spend per paying user (ARPPU), followed by revenue retained after platform deductions and operating-cost coverage.
+
+
+### Average monthly spending and character guarantee target
+
+The founder approved the following monthly average revenue per paying user (ARPPU) assumptions:
+
+- Conservative: **$20 per paying user per month**.
+- Expected: **$25 per paying user per month**.
+- Optimistic: **$30 per paying user per month**.
+
+These are averages across paying users, not across every MAU. The founder expects some players to spend more when pursuing new character banners, while many payers will spend less. The planned banner cadence is usually one or two new characters per month. A character guarantee is a spending ceiling for a particular target, not an assumption that every payer spends that amount.
+
+The proposed pity system is intended to require **30% fewer currency units** than the MHUR comparison benchmark: 2,000 benchmark currency units versus 1,400 proposed units. If the approximate MHUR real-money guarantee comparison is $400, a 30% reduction implies approximately **$280** for our guarantee target ($400 × 70%), not $250. Both the $400 comparison and $280 target are planning estimates, not verified current store prices. The actual real-money cost will depend on pack denominations, bonus currency, and any free currency earned.
+
+#### Preliminary monthly gross-revenue scenarios
+
+Using the provisional 19,800–24,200 monthly paying-user estimate:
+
+| Scenario | Monthly spend per payer | Estimated monthly gross revenue |
+|---|---:|---:|
+| Conservative | $20 | $396,000–$484,000 |
+| **Expected** | **$25** | **$495,000–$605,000** |
+| Optimistic | $30 | $594,000–$726,000 |
+
+At the expected $25 ARPPU, modeled studio receipts after the assumed platform deduction would be approximately **$346,500–$423,500 per month at 70% retention**, or **$321,750–$393,250 at 65% retention**. These are modeled receipts before payroll, server costs, marketing, taxes, licensing/royalties, refunds, chargebacks, and other operating expenses; they are not profit.
+
+All revenue results are highly dependent on the provisional MAU estimate, the inherited 10:1 MAU-to-DAU assumption, the 20% payer conversion assumption, and the proposed ARPPU. They are scenarios for testing, not guaranteed results. Validate with cohort data and actual store performance when available.
+
+**Next financial work:** test whether the projected receipts can support the full operating plan, including the $10,400 monthly server allowance, and build a downside case for lower MAU, conversion, and spend.
