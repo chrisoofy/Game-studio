@@ -1,0 +1,93 @@
+# Step 7 — Publisher Review: Questions and Founder Responses
+
+**Project:** Dandadan: YOKAI VS ALIENS!  
+**Studio:** Divided Spirit Games  
+**Purpose:** Record the founder's responses to a simulated publisher review. This is a planning exercise, not a record of an actual publisher meeting or a guarantee of commercial performance.
+
+## Publisher challenge 1 — Financial viability
+
+**Publisher question**
+
+Your estimated development budget is approximately $1.49 million, with an additional estimated $124,800 in annual server operating costs. Because the game is free-to-play, what makes you confident that enough players will purchase optional currency to cover these costs? What happens if the player base is large but most players never spend?
+
+**Founder response**
+
+Games that already exist in this exact model are thriving in the business, while most other genres of games based on anime are struggling. The game would also release while the anime and manga are still ongoing, allowing character releases and seasonal content to be timed around moments when hype is at its highest. This could improve sales. Dandadan is also one of the most popular anime/manga properties right now.
+
+**Publisher review**
+
+The response identifies a plausible market opportunity: comparable anime free-to-play games, an existing franchise audience, and content timing around franchise milestones. However, popularity and comparable examples do not guarantee conversion or spending. The financial plan still needs player, payer-conversion, average-spend, retention, and downside-case assumptions. **This is the selected weakest area for further improvement.**
+
+## Publisher challenge 2 — Competition and differentiation
+
+**Publisher question**
+
+Why should players leave established games such as My Hero Ultra Rumble or Fortnite to play this game? What does it offer that competitors cannot easily replicate?
+
+**Founder response**
+
+Unlike MHUR, this game features new combat through NPC factions that would attract players. Each character would play very differently because of Dandadan's unusually varied and wacky powers. The combat would be similar to MHUR in style rather than gameplay, giving players something familiar while still feeling fresh. Characters often work together in the source material, so the game could create stronger synergies through team attacks and a more united feel in combat. If the game performs well, a power-fusion system could be added within the first year, giving players another reason to return and potentially increasing interest in new characters and powerful combinations.
+
+**Publisher review**
+
+The proposed differentiators are NPC alien/yokai faction combat, highly distinct character kits, coordinated team attacks, and a possible later power-fusion system. The power-fusion feature is a future possibility, not a launch commitment. Character balance and avoiding pay-to-win combinations will be important.
+
+## Publisher challenge 3 — Player retention
+
+**Publisher question**
+
+Once players have unlocked favorite characters and experienced the maps, what gives them a reason to keep playing six months or a year after launch? How will the game avoid becoming repetitive?
+
+**Founder response**
+
+The studio would add new maps and characters on scheduled releases, similar to MHUR, but time those releases differently so they do not directly compete with MHUR's content drops. This could help retain players for the majority of the game's lifespan.
+
+**Publisher review**
+
+Scheduled character and map releases provide a clear live-service retention strategy. Release timing can help promotional visibility, but it cannot guarantee that players will stay. Smaller events, balance updates, and meaningful gameplay improvements between major releases could help maintain engagement.
+
+## Publisher challenge 4 — Development risks and scope
+
+**Publisher question**
+
+The game includes a large roster, distinct abilities, team combinations, NPC factions, multiplayer infrastructure, and regular content updates. What happens if the 18-month schedule slips or the team cannot deliver everything at the expected quality? What would be prioritized or delayed?
+
+**Founder response**
+
+The studio would prioritize gameplay and balancing, pushing cosmetics into the background. This would let the main focus of the game shine and help it capture an audience. Features planned for later could then be added when ready and promoted as additional content, attracting more players while continuing to engage the original player base.
+
+**Publisher review**
+
+Prioritizing core gameplay over cosmetics is a sensible scope-control choice. The project should also protect multiplayer stability, security, testing, and quality assurance; these are essential foundations, not optional polish. Later features should only be advertised when their scope and delivery are credible.
+
+## Publisher challenge 5 — Franchise longevity
+
+**Publisher question**
+
+The business plan depends heavily on Dandadan's popularity. What happens if the anime loses popularity, the manga ends, or the audience moves on? How can the game remain sustainable if franchise hype decreases?
+
+**Founder response**
+
+Given Dandadan's success, a complete loss of interest seems unlikely. The studio could plan events and marketing around the conclusion of the manga and anime, similar to how MHUR uses franchise-related content. The game could also give characters unique variations of their abilities that have not appeared in the anime, helping maintain player interest with or without new anime or manga content. The founder expects the anime to have at least four more years and believes it would not end until years into the game's life cycle.
+
+**Publisher review**
+
+The answer proposes useful ways to build game-specific interest: events around major franchise milestones and original ability variations. The four-year anime timeline is the founder's current expectation, not a confirmed schedule or guaranteed business assumption. The game should be designed to remain engaging even if the anime or manga schedule changes or franchise attention declines.
+
+## Overall publisher-review assessment
+
+| Challenge | Assessment |
+|---|---|
+| Financial viability | Opportunity identified; quantitative revenue forecast still needed. |
+| Competition | Clear proposed differentiation through NPC factions, character variety, and team synergy. |
+| Player retention | Scheduled characters and maps provide a live-service content plan. |
+| Development risks | Core gameplay and balance prioritized over cosmetics; essential quality work must remain protected. |
+| Franchise longevity | Franchise events and original ability variations could extend engagement beyond new episodes or chapters. |
+
+## Selected weakness to improve: financial viability
+
+The founder agrees that financial viability is the weakest part of the current business plan and has selected it for improvement.
+
+The next planning work will develop a realistic player-and-revenue forecast that connects the existing development budget, server-cost estimate, free-to-play model, and currency shop. It should distinguish downloads, active players, paying-player conversion, average spend, repeat purchases, platform deductions, and operating costs. It should include conservative, expected, and optimistic scenarios rather than relying on franchise popularity alone.
+
+**Status:** Publisher questions and founder responses recorded. Financial forecasting is the next task and is not yet complete.
