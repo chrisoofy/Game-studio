@@ -91,3 +91,26 @@ The founder agrees that financial viability is the weakest part of the current b
 The next planning work will develop a realistic player-and-revenue forecast that connects the existing development budget, server-cost estimate, free-to-play model, and currency shop. It should distinguish downloads, active players, paying-player conversion, average spend, repeat purchases, platform deductions, and operating costs. It should include conservative, expected, and optimistic scenarios rather than relying on franchise popularity alone.
 
 **Status:** Publisher questions and founder responses recorded. Financial forecasting is the next task and is not yet complete.
+
+
+## Financial forecast — initial audience baseline
+
+**Founder-provided market assumption:** The founder estimates that My Hero Ultra Rumble has approximately **18,000–22,000 daily active players across all platforms**. The founder notes that the daily estimate is derived from concurrent-player observations and that concurrent activity is believed to be similar in scale. This is an assumption supplied for the business plan, not an independently verified platform-wide figure. It should be labeled as an estimate in any presentation.
+
+The founder expects Dandadan: YOKAI VS ALIENS! may launch with a stronger initial audience than a typical new anime game because My Hero Ultra Rumble has demonstrated demand for the anime battle-royale model, while Dandadan has an active anime/manga audience. This is a market hypothesis, not a guarantee. The forecast should not assume MHUR players must abandon that game; some may play both.
+
+### Initial daily active player scenarios
+
+The founder selected **55%** as the expected audience-capture assumption. The conservative case remains 40%, and the optimistic case is 80%.
+
+| Scenario | Assumed share of MHUR estimated daily audience | Estimated Dandadan daily active players |
+|---|---:|---:|
+| Conservative | 40% | 7,200–8,800 DAU |
+| **Expected** | **55%** | **9,900–12,100 DAU** |
+| Optimistic | 80% | 14,400–17,600 DAU |
+
+**Calculation:** estimated MHUR daily audience × assumed capture rate. For example, 18,000 × 55% = 9,900 and 22,000 × 55% = 12,100.
+
+These figures are preliminary scenario estimates, not unique downloads, monthly active users, guaranteed launch-day players, or verified concurrent-player counts. DAU and CCU must be tracked separately in the full operating forecast. The founder's note that CCU is similar in scale is not enough to treat DAU and peak CCU as interchangeable; peak concurrency will need its own measured or explicitly modeled assumption before final server-cost planning.
+
+**Status:** Initial audience baseline and expected capture rate selected. Next financial work: establish a defensible concurrent-player assumption, payer conversion, average monthly spend per paying user, and revenue/operating-cost scenarios.
