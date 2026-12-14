@@ -317,3 +317,12 @@ These are proposed release-management actions for the business plan. Completion 
 The player-support plan has been approved. It includes five player FAQs, a reusable bug-report form, a customer-support reply template, three community rules, a first post-launch stability update plan, three accessibility options, and a minimal player-data collection and privacy plan.
 
 See [Step 6 — Player Support](planning/18-step-6-player-support.md). These are proposed policies and features; support operations and accessibility implementation remain future production tasks.
+
+
+## Business planning assignment — Step 7: publisher review
+
+The simulated publisher review has been completed. The founder's answers to all five publisher challenges—financial viability, competition, player retention, development risks, and franchise longevity—are recorded in [Step 7 — Publisher Review](planning/19-step-7-publisher-review.md).
+
+The selected weakness to improve is **financial viability**. The next task is to build a player-and-revenue forecast that connects the existing development budget, server-cost estimate, free-to-play model, and currency shop. The forecast will distinguish downloads, active players, payer conversion, average spend, repeat purchases, platform deductions, and operating costs, with conservative, expected, and optimistic scenarios.
+
+**Status:** Publisher questions and founder responses documented. Financial forecasting remains in progress.
