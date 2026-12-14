@@ -178,3 +178,9 @@ See [Step 1 — Team and 18-month schedule](planning/06-studio-jobs-and-work-boa
 A professional 18-month indie-studio budget has been prepared in USD. The current planning estimate is **$1,690,950**, including estimated staffing, employer costs, art, audio, tools, testing, release preparation, advertising, equipment, business operations, and a 15% contingency reserve. The document identifies assumptions and excludes unknown Dandadan intellectual-property licensing costs.
 
 See [Step 2 — Professional Development Budget](planning/16-step-2-professional-budget.md). All figures are estimates, not quotes or confirmed commitments.
+
+## Step 2 budget update — owner combines two leadership roles
+
+The founder/owner will serve as both Game Design Lead and Producer / Project Manager, combined into one Studio Director (Owner) position. The budget allocates half of each former role's planned salary cost to this combined position. The revised professional 18-month project estimate is **$1,491,742 USD**, including a 15% contingency reserve. The other six roles and non-payroll assumptions remain unchanged.
+
+See [Step 2 — Professional Development Budget](planning/16-step-2-professional-budget.md) and [Step 1 — Team and 18-month schedule](planning/06-studio-jobs-and-work-board.md).
