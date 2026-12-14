@@ -243,3 +243,8 @@ Sources for fee assumptions:
 ### Step 3 update — six optional currency purchase tiers
 
 The selected free-to-play model now includes six proposed optional currency purchase prices: **$4.99, $9.99, $19.99, $39.99, $59.99, and $99.99**. The currency amount and any bulk-purchase bonus for each tier remain to be balanced around the proposed 1,400-currency character pity target. The six tiers are not required to play. See [Step 3 — Pricing and Sales Plan](planning/17-step-3-pricing-and-sales.md) for the platform-fee assumptions and updated break-even math.
+
+
+### Step 3 update — MHUR-matched currency pack quantities
+
+The six proposed currency tiers now match six standard U.S. MHUR Hero Crystal pack benchmarks: **$4.99 / 2,450; $9.99 / 5,000; $24.99 / 13,000; $44.99 / 24,500; $59.99 / 34,000; and $99.99 / 61,000**. The proposed character pity target remains 30% lower in currency (illustrative 1,400 versus 2,000). The $74.99 / 44,000-crystal MHUR pack is omitted to keep this proposal to six tiers. See [Step 3 — Pricing and Sales Plan](planning/17-step-3-pricing-and-sales.md) for assumptions, sources, and updated break-even math.
