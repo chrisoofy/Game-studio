@@ -400,3 +400,15 @@ At this downside audience level, the $10,400 monthly server allowance is about 4
 This is a sensitivity test, not a complete worst-case forecast. It holds payer conversion, ARPPU, platform retention, and server allowance constant. Actual server costs may change with traffic. Remaining receipts must cover staff, marketing, taxes, licensing/royalties, refunds, chargebacks, support, and other operating costs. The provisional MAU-to-DAU ratio remains unvalidated.
 
 Next: compare modeled receipts against the complete monthly operating budget and test a more severe case with lower conversion or spending.
+
+
+### Step 4 — video reference links added
+
+The two video requirements that could not be produced as original project videos now have **MHUR reference videos** selected and documented:
+
+1. [Official 28-minute MHUR gameplay overview](https://www.youtube.com/watch?v=Z4WoA3rTim4) — reference for battle-royale match footage, character abilities, combat, and team coordination. The video is in Japanese.
+2. [MY HERO ULTRA RUMBLE — Plus Ultra Season 1 Trailer](https://www.youtube.com/watch?v=M8slJQwR7ho) — official Bandai Namco Entertainment America promotional trailer, useful as a reference for character/season marketing and promotional pacing.
+
+These are external reference links, not Dandadan game footage or original Divided Spirit Games advertisements. The repository stores links and descriptions only; the videos and all underlying creative assets remain the rights holders' property. Do not re-upload, edit, or use them in public advertising without permission.
+
+See [Step 4 — Video Reference Links](planning/20-step-4-video-reference-links.md) for descriptions, intended assignment use, and source pages.
