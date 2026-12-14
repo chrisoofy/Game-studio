@@ -238,3 +238,8 @@ Sources for fee assumptions:
 - Steamworks, [Reporting and Payments FAQ](https://partner.steamgames.com/doc/finance/payments_salesreporting/faq).
 - Microsoft, [App Developer Agreement](https://learn.microsoft.com/en-us/legal/windows/agreements/app-developer-agreement).
 - PlayStation, [PlayStation Partners](https://partners.playstation.net/) (commercial arrangements are handled through partner agreements).
+
+
+### Step 3 update — six optional currency purchase tiers
+
+The selected free-to-play model now includes six proposed optional currency purchase prices: **$4.99, $9.99, $19.99, $39.99, $59.99, and $99.99**. The currency amount and any bulk-purchase bonus for each tier remain to be balanced around the proposed 1,400-currency character pity target. The six tiers are not required to play. See [Step 3 — Pricing and Sales Plan](planning/17-step-3-pricing-and-sales.md) for the platform-fee assumptions and updated break-even math.
