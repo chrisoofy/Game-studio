@@ -359,3 +359,22 @@ For an initial estimate, the existing server-planning assumption of 10 MAU per D
 | **Estimated monthly paying users** | **19,800** | **24,200** |
 
 Next input: average monthly spend per paying user (ARPPU), needed to estimate gross and studio-retained revenue.
+
+
+### Step 7 financial forecast — monthly spending and character guarantee
+
+The founder approved these average monthly spending assumptions **per paying user (ARPPU)**: $20 conservative, **$25 expected**, and $30 optimistic. This is average spending among monthly payers, not all MAU. The founder expects some players to spend more when pursuing new character banners; the planned cadence is usually one or two new characters per month. The character guarantee is a target ceiling for a specific character, not a prediction that every payer spends that much.
+
+The proposed pity system aims to require 30% fewer currency units than the MHUR comparison benchmark (2,000 versus 1,400). If the approximate MHUR real-money guarantee comparison is $400, a 30% reduction implies **about $280** for our target ($400 × 70%), rather than $250. The $400 and $280 figures are planning estimates, not verified current store prices; actual spend depends on currency pack denominations, bonus currency, and free currency earned.
+
+Using the provisional 19,800–24,200 monthly paying-user estimate:
+
+| Scenario | Monthly spend per payer | Estimated monthly gross revenue |
+|---|---:|---:|
+| Conservative | $20 | $396,000–$484,000 |
+| **Expected** | **$25** | **$495,000–$605,000** |
+| Optimistic | $30 | $594,000–$726,000 |
+
+At the expected $25 ARPPU, modeled studio receipts after platform deductions are approximately **$346,500–$423,500/month at 70% retention**, or **$321,750–$393,250/month at 65% retention**. These are receipts before payroll, servers, marketing, taxes, licensing/royalties, refunds, chargebacks, and other operating costs—not profit.
+
+These projections depend on the provisional MAU estimate, the unvalidated 10:1 MAU-to-DAU planning ratio, the 20% payer conversion assumption, and the proposed ARPPU. They are scenarios, not guaranteed outcomes. Next: test operating-cost coverage and build a downside case.
