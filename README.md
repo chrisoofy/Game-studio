@@ -343,3 +343,19 @@ The founder selected **55%** as the expected share of that estimated audience fo
 These preliminary figures are calculated from the 18,000–22,000 baseline. They are not downloads, monthly active users, or verified concurrent-player counts. DAU and CCU must remain separate in the final forecast; the founder's estimate that concurrent activity is similar in scale does not establish a precise peak-CCU figure. Payer conversion, average monthly spend, and revenue/operating-cost scenarios remain to be modeled.
 
 See [Step 7 — Publisher Review](planning/19-step-7-publisher-review.md) for the publisher questions, founder answers, and developing financial forecast.
+
+
+### Step 7 financial forecast — monthly payer conversion
+
+The founder selected **20% monthly payer conversion**, meaning 20% of unique monthly active users are assumed to make at least one purchase in a month. The rationale is that summoning banners will remain active throughout the month, with usually one or two new character releases per month creating recurring purchase opportunities. This is a planning assumption to test, not a guaranteed conversion rate.
+
+For an initial estimate, the existing server-planning assumption of 10 MAU per DAU is applied to the expected 9,900–12,100 DAU range. That implies approximately 99,000–121,000 MAU and 19,800–24,200 monthly paying users at 20% conversion. The 10:1 ratio is provisional and not measured retention data; the forecast must be updated when reliable player cohort data is available.
+
+| Metric | Low estimate | High estimate |
+|---|---:|---:|
+| Expected DAU | 9,900 | 12,100 |
+| Provisional MAU | 99,000 | 121,000 |
+| Monthly payer conversion | 20% | 20% |
+| **Estimated monthly paying users** | **19,800** | **24,200** |
+
+Next input: average monthly spend per paying user (ARPPU), needed to estimate gross and studio-retained revenue.
