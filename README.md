@@ -172,3 +172,9 @@ The eight studio jobs and 12-task work board have been expanded into an **18-mon
 See [Step 1 — Team and 18-month schedule](planning/06-studio-jobs-and-work-board.md).
 
 **Next:** Step 2 — Build the estimated project budget. All costs and staffing assumptions will be clearly labeled as estimates; no actual staff or vendor costs have been confirmed.
+
+## Business planning assignment — Step 2 budget draft
+
+A professional 18-month indie-studio budget has been prepared in USD. The current planning estimate is **$1,690,950**, including estimated staffing, employer costs, art, audio, tools, testing, release preparation, advertising, equipment, business operations, and a 15% contingency reserve. The document identifies assumptions and excludes unknown Dandadan intellectual-property licensing costs.
+
+See [Step 2 — Professional Development Budget](planning/16-step-2-professional-budget.md). All figures are estimates, not quotes or confirmed commitments.
