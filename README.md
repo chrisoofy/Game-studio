@@ -248,3 +248,8 @@ The selected free-to-play model now includes six proposed optional currency purc
 ### Step 3 update — MHUR-matched currency pack quantities
 
 The six proposed currency tiers now match six standard U.S. MHUR Hero Crystal pack benchmarks: **$4.99 / 2,450; $9.99 / 5,000; $24.99 / 13,000; $44.99 / 24,500; $59.99 / 34,000; and $99.99 / 61,000**. The proposed character pity target remains 30% lower in currency (illustrative 1,400 versus 2,000). The $74.99 / 44,000-crystal MHUR pack is omitted to keep this proposal to six tiers. See [Step 3 — Pricing and Sales Plan](planning/17-step-3-pricing-and-sales.md) for assumptions, sources, and updated break-even math.
+
+
+### Step 3 update — seventh currency tier added
+
+At the user's request, the **$74.99 / 44,000-currency** MHUR comparison pack is included. The shop now has seven proposed tiers: **$4.99 / 2,450; $9.99 / 5,000; $24.99 / 13,000; $44.99 / 24,500; $59.99 / 34,000; $74.99 / 44,000; and $99.99 / 61,000**. The 30%-lower pity target remains unchanged. Break-even estimates for the added $74.99 tier are 28,418 transactions under the 30% fee assumption and 30,604 under the 35% stress case.
