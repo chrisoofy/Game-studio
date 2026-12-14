@@ -25,21 +25,21 @@ The 30% figure is a planning assumption across platforms, not a claim that every
 
 The Step 2 professional development budget is **$1,491,742 USD**. The following simple calculations assume every purchase is at the stated example price and apply only the modeled platform deduction. They do not include additional operating costs, IP licensing/royalties, taxes not already excluded, refunds, chargebacks, or post-launch support beyond the existing estimate.
 
-| Currency tier | Player price | Studio keeps at 30% fee (70%) | Studio keeps at 35% deduction (65%) |
-|---|---:|---:|---:|
-| 1 | $4.99 | about $3.49 | about $3.24 |
-| 2 | $9.99 | about $6.99 | about $6.49 |
-| 3 | $19.99 | about $13.99 | about $12.99 |
-| 4 | $39.99 | about $27.99 | about $25.99 |
-| 5 | $59.99 | about $41.99 | about $38.99 |
-| 6 | $99.99 | about $69.99 | about $64.99 |
+| Currency tier | MHUR comparison pack | Currency quantity | Studio keeps at 30% fee (70%) | Studio keeps at 35% deduction (65%) |
+|---|---:|---:|---:|---:|
+| 1 | $4.99 | 2,450 | about $3.49 | about $3.24 |
+| 2 | $9.99 | 5,000 | about $6.99 | about $6.49 |
+| 3 | $24.99 | 13,000 | about $17.49 | about $16.24 |
+| 4 | $44.99 | 24,500 | about $31.49 | about $29.24 |
+| 5 | $59.99 | 34,000 | about $41.99 | about $38.99 |
+| 6 | $99.99 | 61,000 | about $69.99 | about $64.99 |
 
 | Purchase tier | Transactions to recover $1,491,742 at 30% fee | Transactions at 35% deduction |
 |---|---:|---:|
 | $4.99 | 427,067 | 459,918 |
 | $9.99 | 213,320 | 229,729 |
-| $19.99 | 106,607 | 114,807 |
-| $39.99 | 53,290 | 57,390 |
+| $24.99 | 85,277 | 91,837 |
+| $44.99 | 47,368 | 51,012 |
 | $59.99 | 35,524 | 38,257 |
 | $99.99 | 21,313 | 22,953 |
 
@@ -47,9 +47,10 @@ Formula: **break-even transactions = project budget ÷ studio revenue per transa
 
 ### Decision and caveats
 
-The selected approach is **free-to-play with tiered optional purchases**, a 30% baseline fee assumption, and a 35% stress test. The 1,400-currency illustrative pity target is intended to make new characters more attainable than the comparison example. No paid character should be required to access the base game. Dandadan is third-party intellectual property; commercial release requires rights-holder permission, and licensing advances/royalties are not included in the current budget or break-even math.
+The selected approach is **free-to-play with six optional currency purchase tiers matched to the listed MHUR pack quantities**, a 30% baseline fee assumption, and a 35% stress test. The 1,400-currency illustrative pity target is intended to make new characters more attainable than the comparison example. No paid character should be required to access the base game. Dandadan is third-party intellectual property; commercial release requires rights-holder permission, and licensing advances/royalties are not included in the current budget or break-even math.
 
 Sources for fee assumptions:
 - Steamworks, [Reporting and Payments FAQ](https://partner.steamgames.com/doc/finance/payments_salesreporting/faq).
 - Microsoft, [App Developer Agreement](https://learn.microsoft.com/en-us/legal/windows/agreements/app-developer-agreement).
 - PlayStation, [PlayStation Partners](https://partners.playstation.net/) (commercial arrangements are handled through partner agreements).
+- PlayStation Store, [My Hero Ultra Rumble add-ons and Hero Crystal pack quantities](https://store.playstation.com/en-us/product/UP0700-CUSA27946_00-HEROVSGAME000000) (U.S. listing checked for the six pack benchmarks).
